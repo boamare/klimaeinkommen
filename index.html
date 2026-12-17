@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Klimaeinkommen Schweiz</title>
+<meta name="description" content="">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wip-banner" role="note">
+  <strong>Work in Progress</strong>
+  <span>Not public. Please do not share.</span>
+</div>
+
+<div class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><span></span><em data-i18n="brand" style="font-style:normal"></em></a>
+    <div class="langs" role="group" aria-label="Sprache / Language">
+      <button type="button" data-lang="de">DE</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1 data-i18n="hero.h1"></h1>
+        <p class="lede" data-i18n="hero.lede"></p>
+      </div>
+
+      <figure class="slip" style="margin:0">
+        <div class="slip-top">
+          <b data-i18n="slip.name"></b>
+          <span data-i18n="slip.month"></span>
+        </div>
+        <div class="slip-amt">
+          <span class="sign">+</span>
+          <span class="val" id="slipVal">195.50</span>
+          <span class="cur" data-i18n="slip.cur"></span>
+        </div>
+        <div class="slip-for" data-i18n="slip.for"></div>
+        <div class="slip-foot" data-i18n="slip.foot"></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Rechner ===== -->
+<section id="rechner">
+  <div class="wrap">
+    <h2 data-i18n="calc.h2"></h2>
+    <p class="lede text" data-i18n="calc.lede"></p>
+
+    <!-- Teil 1: Das bekommen Sie -->
+    <div class="payout">
+      <div class="payout-in">
+        <div class="hh-label" data-i18n="calc.hh"></div>
+        <div class="q"><label data-i18n="q.adults"></label>
+          <div class="opts" data-field="adults" role="group"></div></div>
+        <div class="q" style="margin-bottom:0"><label data-i18n="q.kids"></label>
+          <div class="opts" data-field="kids" role="group"></div></div>
+      </div>
+
+      <div class="payout-out" aria-live="polite">
+        <div class="po-label" data-i18n="out.label"></div>
+        <div class="po-amt"><span class="po-sign">+</span><span class="po-val" id="poVal">185</span></div>
+        <div class="po-unit" data-i18n="out.month"></div>
+        <div class="po-year" id="poYear"></div>
+      </div>
+    </div>
+    <p class="note text" data-i18n="out.note"></p>
+
+    <!-- Preisregler -->
+    <div class="price-q">
+      <div class="price-head">
+        <label for="price" data-i18n="price.label"></label>
+        <span class="price-val"><span id="priceVal">100</span> CHF</span>
+      </div>
+      <div class="price-yr" id="priceYear"></div>
+      <input type="range" id="price" name="price" min="100" max="400" step="10" value="100">
+      <div class="scale">
+        <span data-i18n="price.min"></span>
+        <span data-i18n="price.max"></span>
+      </div>
+    </div>
+
+    <!-- Teil 2: Was teurer wird -->
+    <h3 class="sub-h" data-i18n="teuer.h"></h3>
+    <p class="sub-p text" data-i18n="teuer.lede"></p>
+    <div class="teuer" id="teuer"></div>
+    <p class="note text" data-i18n="teuer.note"></p>
+
+    <!-- Teil 3: Wie Sie leben -->
+    <h3 class="sub-h" data-i18n="life.h"></h3>
+    <p class="sub-p text" data-i18n="life.lede"></p>
+
+    <div class="modes" role="group">
+      <button type="button" data-mode="rough" data-i18n="mode.rough"></button>
+      <button type="button" data-mode="exact" data-i18n="mode.exact"></button>
+    </div>
+
+    <div class="calc">
+      <div>
+        <div id="sliders"></div>
+        <div id="exact" hidden></div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="r-head" data-i18n="r.h"></div>
+        <div class="r-row r-in"><span data-i18n="r.in"></span><b id="rIn"></b></div>
+        <div class="r-row r-out"><span data-i18n="r.out"></span><b id="rOut"></b></div>
+        <div class="r-paid" id="rPaid"></div>
+        <div class="meter" aria-hidden="true"><i class="mi" id="mIn"></i><i class="mo" id="mOut"></i></div>
+        <div class="r-row r-net" id="rNetRow"><span data-i18n="r.net"></span><b id="rNet"></b></div>
+        <div class="r-verdict" id="rVerdict"></div>
+        <div class="r-year" id="rYear"></div>
+      </div>
+    </div>
+
+    <p class="note text" id="rFoot"></p>
+    <p class="note text" data-i18n="src.model"></p>
+  </div>
+</section>
+
+<!-- ===== So läuft das ab ===== -->
+<section id="ablauf">
+  <div class="wrap">
+    <h2 data-i18n="how.h2"></h2>
+    <div class="steps">
+      <div class="step"><h3 data-i18n="how.1h"></h3><p data-i18n="how.1p"></p></div>
+      <div class="step"><h3 data-i18n="how.2h"></h3><p data-i18n="how.2p"></p></div>
+      <div class="step"><h3 data-i18n="how.3h"></h3><p data-i18n="how.3p"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Wer gewinnt ===== -->
+<section id="wer">
+  <div class="wrap">
+    <h2 data-i18n="win.h2"></h2>
+    <p class="lede text" data-i18n="win.lede"></p>
+
+    <div class="figs">
+      <div class="fig g"><b data-i18n="win.f1n"></b><p data-i18n="win.f1p"></p></div>
+      <div class="fig r"><b data-i18n="win.f2n"></b><p data-i18n="win.f2p"></p></div>
+      <div class="fig b"><b data-i18n="win.f3n"></b><p data-i18n="win.f3p"></p></div>
+    </div>
+
+    <div class="chart">
+      <div class="chart-h" data-i18n="win.geo.h"></div>
+      <div class="chart-s" data-i18n="win.geo.s"></div>
+      <div class="splits">
+        <div class="split"><b>75&thinsp;%</b><span data-i18n="win.geo.city"></span></div>
+        <div class="split"><b>69&thinsp;%</b><span data-i18n="win.geo.mid"></span></div>
+        <div class="split"><b>71&thinsp;%</b><span data-i18n="win.geo.rural"></span></div>
+      </div>
+      <p class="note" data-i18n="win.geo.note"></p>
+    </div>
+
+    <div class="chart">
+      <div class="chart-h" data-i18n="win.hh.h"></div>
+      <div class="chart-s" data-i18n="win.hh.s"></div>
+      <div class="rows" id="hhRows"></div>
+    </div>
+
+    <p class="note text" data-i18n="win.honest"></p>
+  </div>
+</section>
+
+<!-- ===== Warum ===== -->
+<section id="warum">
+  <div class="wrap">
+    <h2 data-i18n="why.h2"></h2>
+    <div class="cards">
+      <div class="card"><h3 data-i18n="why.1h"></h3><p data-i18n="why.1p"></p></div>
+      <div class="card"><h3 data-i18n="why.2h"></h3><p data-i18n="why.2p"></p></div>
+      <div class="card"><h3 data-i18n="why.3h"></h3><p data-i18n="why.3p"></p></div>
+      <div class="card"><h3 data-i18n="why.4h"></h3><p data-i18n="why.4p"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Preispfad ===== -->
+<section id="preis">
+  <div class="wrap">
+    <h2 data-i18n="path.h2"></h2>
+    <p class="lede text" data-i18n="path.lede"></p>
+
+    <div class="chart">
+      <div class="chart-h" data-i18n="path.c1h"></div>
+      <div class="chart-s" data-i18n="path.c1s"></div>
+      <div class="cols" id="priceCols"></div>
+    </div>
+
+    <div class="chart">
+      <div class="chart-h" data-i18n="path.c2h"></div>
+      <div class="chart-s" data-i18n="path.c2s"></div>
+      <div class="cols" id="backCols"></div>
+    </div>
+
+    <div class="chart text">
+      <h3 data-i18n="path.after"></h3>
+      <p style="margin-top:8px;color:var(--ink2);font-size:.9375rem" data-i18n="path.afterp"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Machbarkeit ===== -->
+<section id="machbar">
+  <div class="wrap">
+    <h2 data-i18n="do.h2"></h2>
+    <div class="cards">
+      <div class="card"><h3 data-i18n="do.1h"></h3><p data-i18n="do.1p"></p></div>
+      <div class="card"><h3 data-i18n="do.2h"></h3><p data-i18n="do.2p"></p></div>
+      <div class="card"><h3 data-i18n="do.3h"></h3><p data-i18n="do.3p"></p></div>
+      <div class="card"><h3 data-i18n="do.4h"></h3><p data-i18n="do.4p"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Einwände ===== -->
+<section id="einwaende">
+  <div class="wrap">
+    <h2 data-i18n="faq.h2"></h2>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+
+<!-- ===== Kontakt ===== -->
+<section id="kontakt">
+  <div class="wrap">
+    <div class="cta">
+      <h2 data-i18n="cta.h2"></h2>
+      <p data-i18n="cta.p"></p>
+      <p data-i18n="cta.p2"></p>
+      <form class="reg" id="reg" novalidate>
+        <h3 id="rf-h"></h3>
+        <p class="reg-lede" id="rf-lede"></p>
+
+        <div class="reg-row">
+          <div class="reg-f">
+            <label for="rf-name" id="rf-lname"></label>
+            <input type="text" id="rf-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="reg-f">
+            <label for="rf-email" id="rf-lemail"></label>
+            <input type="email" id="rf-email" name="email" autocomplete="email" required>
+          </div>
+        </div>
+
+        <div class="reg-f">
+          <label for="rf-comment" id="rf-lcomment"></label>
+          <textarea id="rf-comment" name="comment" rows="3"></textarea>
+        </div>
+
+        <label class="reg-consent">
+          <input type="checkbox" id="rf-consent" name="consent" required>
+          <span id="rf-lconsent"></span>
+        </label>
+
+        <!-- Koederfeld gegen Spam-Roboter. Menschen sehen es nicht. -->
+        <input type="text" name="_honey" id="rf-honey" class="reg-honey"
+               tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="reg-actions">
+          <button type="submit" class="btn" id="rf-send"></button>
+          <p class="reg-err" id="rf-err" role="alert"></p>
+        </div>
+
+        <p class="reg-privacy" id="rf-privacy"></p>
+      </form>
+
+      <div class="reg-ok" id="regOk" hidden>
+        <h3 id="rf-okh"></h3>
+        <p id="rf-okp"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Quellen ===== -->
+<section id="quellen">
+  <div class="wrap">
+    <h2 data-i18n="src.h2"></h2>
+    <div class="src">
+      <p data-i18n="src.lede"></p>
+      <ul>
+        <li data-i18n="src.1"></li>
+        <li data-i18n="src.2"></li>
+        <li data-i18n="src.3"></li>
+        <li data-i18n="src.4"></li>
+        <li data-i18n="src.5"></li>
+        <li data-i18n="src.6"></li>
+        <li data-i18n="src.7"></li>
+        <li data-i18n="src.8"></li>
+        <li data-i18n="src.9"></li>
+        <li data-i18n="src.10"></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p data-i18n="foot.1"></p>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+<script src="form.js"></script>
+</body>
+</html>
+

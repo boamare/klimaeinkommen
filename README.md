@@ -25,10 +25,21 @@ Das Formular ist bewusst eigenständig: Es bringt seine Texte selbst mit und lie
 Sprache aus dem `lang`-Attribut der Seite. Darum lässt es sich später ändern, ohne
 `i18n.js` oder `app.js` anzufassen.
 
-## Hochladen
+## Aufschalten
 
-Ordner auf das bestehende Vercel-Projekt im Dashboard ziehen. Nicht auf `vercel.com/new`,
-das legt ein zweites Projekt an.
+Das Vercel-Projekt `klimaeinkommen` hängt an diesem Repository. Jeder Push auf `main`
+schaltet automatisch auf klima-einkommen.ch auf. Es braucht kein Hochladen von Hand mehr.
+
+Zwei Dinge, die dabei gern übersehen werden:
+
+- Vercel baut **nicht rückwirkend**. Commits, die vor dem Verbinden entstanden sind,
+  lösen nichts aus — erst der nächste Push nach dem Verbinden.
+- Wer weiterhin einen Ordner ins Dashboard zieht, erzeugt eine Aufschaltung an diesem
+  Repository vorbei. Danach stimmen Live-Stand und `main` nicht mehr überein. Besser
+  alles über Commits laufen lassen.
+
+Zurückrollen geht in Vercel unter Deployments mit «Promote to Production» auf einer
+älteren Aufschaltung.
 
 ## Anmeldeformular einrichten
 

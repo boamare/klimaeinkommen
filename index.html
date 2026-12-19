@@ -17,10 +17,13 @@
 
 <div class="bar">
   <div class="wrap">
-    <a class="brand" href="#top"><span></span><em data-i18n="brand" style="font-style:normal"></em></a>
-    <div class="langs" role="group" aria-label="Sprache / Language">
-      <button type="button" data-lang="de">DE</button>
-      <button type="button" data-lang="en">EN</button>
+    <a class="brand" href="#top"><svg class="brand-mark" width="34" height="34" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path d="M98.3 27.86A50 50 0 1 1 35 16.7" fill="none" stroke="#75B947" stroke-width="10"/><path d="M30.07 9.15 47.47 9.5 39.07 24.74Z" fill="#75B947"/><circle cx="60" cy="60" r="36" fill="#009F4E"/><g fill="none" stroke="#fff" stroke-width="1.8" opacity=".6"><ellipse cx="60" cy="60" rx="15" ry="36"/><path d="M27.3 45h65.4M27.3 75h65.4"/></g><path d="M53.5 37h13v46h-13z" fill="#FAEA25"/><path d="M37 53.5h46v13H37z" fill="#FAEA25"/></svg><em data-i18n="brand" style="font-style:normal"></em></a>
+    <div class="bar-right">
+      <div class="langs" role="group" aria-label="Sprache / Language">
+        <button type="button" data-lang="de">DE</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="join" href="#kontakt" data-i18n="nav.join"></a>
     </div>
   </div>
 </div>
@@ -32,8 +35,13 @@
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <h1 data-i18n="hero.h1"></h1>
+        <div class="kicker"><svg class="flag" width="28" height="28" viewBox="0 0 32 32" role="img" aria-label="Schweizer Fahne"><rect width="32" height="32" fill="#E52528"/><path d="M13 6h6v20h-6z M6 13h20v6H6z" fill="#fff"/></svg><span data-i18n="hero.kicker"></span></div>
+        <h1><span data-i18n="hero.h1a"></span> <span class="h1-plus" data-i18n="hero.h1b"></span></h1>
         <p class="lede" data-i18n="hero.lede"></p>
+        <div class="hero-cta">
+          <a class="btn btn-red" href="#rechner" data-i18n="hero.cta1"></a>
+          <a class="btn btn-line" href="#ablauf" data-i18n="hero.cta2"></a>
+        </div>
       </div>
 
       <figure class="slip" style="margin:0">
@@ -312,6 +320,7 @@
 
 <footer>
   <div class="wrap">
+    <div class="who"><svg class="flag" width="28" height="28" viewBox="0 0 32 32" role="img" aria-label="Schweizer Fahne"><rect width="32" height="32" fill="#E52528"/><path d="M13 6h6v20h-6z M6 13h20v6H6z" fill="#fff"/></svg><p data-i18n="foot.who"></p></div>
     <p data-i18n="foot.1"></p>
   </div>
 </footer>

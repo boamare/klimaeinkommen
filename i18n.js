@@ -14,6 +14,12 @@ de: {
 
 /* Hero */
 "hero.h1":"Treibhausgase kosten. Das Geld kommt zu Ihnen zurück.",
+"hero.kicker":"Eidgenössische Volksinitiative · in Vorbereitung",
+"hero.h1a":"Treibhausgase kosten.",
+"hero.h1b":"Das Geld kommt zu Ihnen zurück.",
+"hero.cta1":"Was bekomme ich?",
+"hero.cta2":"So funktioniert es",
+"nav.join":"Mitmachen",
 "hero.lede":"Jede Tonne Treibhausgas bekommt einen Preis. Alles, was dabei eingenommen wird, geht an die Bevölkerung zurück — jeden Monat, für jede Person gleich viel. Wer wenig verursacht, bekommt mehr zurück, als er zahlt. Das sind rund sieben von zehn Haushalten.",
 "slip.name":"Klimaeinkommen",
 "slip.month":"November",
@@ -287,6 +293,7 @@ de: {
 "src.9":"SECO zum Grenzausgleich der EU; britische Regierung zum CBAM ab 2027.",
 "src.10":"Machbarkeitsstudie Klimaeinkommen, 2026 — laufende Arbeiten, noch nicht veröffentlicht.",
 
+"foot.who":"Herausgeberin: [Name der Trägerschaft], [Ort]. Diese Seite wird von keiner politischen Partei herausgegeben.",
 "foot.1":"Die Zahlen auf dieser Seite sind Modellrechnungen, keine Prognosen. Wie hoch der Preis am Anfang ist, wie schnell er steigt und wie mit den heutigen Abgaben umgegangen wird, ist politisch zu entscheiden."
 },
 
@@ -300,6 +307,12 @@ en: {
 "lang.other":"Auf Deutsch lesen",
 
 "hero.h1":"Greenhouse gases cost money. The money comes back to you.",
+"hero.kicker":"Federal popular initiative · in preparation",
+"hero.h1a":"Greenhouse gases cost money.",
+"hero.h1b":"The money comes back to you.",
+"hero.cta1":"What do I get?",
+"hero.cta2":"How it works",
+"nav.join":"Get involved",
 "hero.lede":"Every tonne of greenhouse gas gets a price. Everything collected goes back to the population — every month, the same amount for every person. Those who cause little get back more than they pay. That is around seven in ten households.",
 "slip.name":"Climate Income",
 "slip.month":"November",
@@ -564,6 +577,7 @@ en: {
 "src.9":"SECO on the EU border adjustment; UK government on CBAM from 2027.",
 "src.10":"Climate Income feasibility study, 2026 — work in progress, not yet published.",
 
+"foot.who":"Published by: [Name of the sponsoring committee], [Place]. This site is not published by any political party.",
 "foot.1":"The figures on this page are model calculations, not forecasts. How high the price starts, how fast it rises and how today's levies are handled are political decisions."
 }
 };

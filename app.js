@@ -163,7 +163,7 @@ const chf = v => nf(Math.round(v)) + ".–";
 const $  = s => document.querySelector(s);
 const $$ = s => Array.prototype.slice.call(document.querySelectorAll(s));
 
-const SEV = ["#0E7A4F", "#4E9A3C", "#C08A1E", "#D2691E", "#B23A1E", "#9E2B18"];
+const SEV = ["#00733A", "#3E7F2A", "#8A6D00", "#B3540F", "#C81E21", "#9E1A1C"];
 const sevColor = (i, n) =>
   n <= 1 ? SEV[0] : SEV[Math.min(SEV.length - 1, Math.round(i / (n - 1) * (SEV.length - 1)))];
 

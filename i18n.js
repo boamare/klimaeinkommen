@@ -19,7 +19,7 @@ de: {
 "slip.month":"November",
 "slip.cur":"CHF",
 "slip.for":"Für zwei Erwachsene und zwei Kinder",
-"slip.foot":"Rechenbeispiel bei 100 Franken pro Tonne. Dafür wird Fliegen teurer, Rindfleisch und alles, was von weit her kommt. Tanken und Heizen nicht — die tragen heute schon ihren Preis. Was unter dem Strich bleibt, rechnen Sie gleich hier unten aus.",
+"slip.foot":"Rechenbeispiel bei 100 Franken pro Tonne. Dafür wird teurer, was viel Treibhausgas verursacht: Fliegen, Rindfleisch, Tanken und alles, was von weit her kommt. Nur Heizöl und Gas tragen heute schon einen Teil. Was unter dem Strich bleibt, rechnen Sie gleich hier unten aus.",
 
 /* Rechner */
 /* --- Teil 1: Das bekommen Sie --- */
@@ -305,7 +305,7 @@ en: {
 "slip.month":"November",
 "slip.cur":"CHF",
 "slip.for":"For two adults and two children",
-"slip.foot":"Worked example at 100 francs per tonne. In return, flying gets more expensive, so does beef and anything shipped from far away. Filling up and heating do not — they already carry their price today. What is left at the end, you can work out right below.",
+"slip.foot":"Worked example at 100 francs per tonne. In return, what causes a lot of greenhouse gas gets more expensive: flying, beef, filling up, and anything shipped from far away. Only heating oil and gas already carry part of the price. What is left at the end, you can work out right below.",
 
 /* --- Part 1: what you receive --- */
 "calc.h2":"Does this pay off for me?",

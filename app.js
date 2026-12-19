@@ -10,8 +10,9 @@
 // Aufschlag pro Tonne für eine Quelle, die heute schon `paid` trägt
 const topUp = (price, paid) => Math.max(0, price - paid);
 
-/* Ertrag pro Kopf und Jahr. Nur der Aufschlag fliesst in den Topf:
-   Benzin trägt heute schon rund 330 Franken pro Tonne, Heizöl und Gas 120. */
+/* Ertrag pro Kopf und Jahr. Nur der Aufschlag fliesst in den Topf. Angerechnet
+   wird allein die CO2-Abgabe auf Heizöl und Gas von 120 Franken pro Tonne; die
+   Mineralölsteuer ist eine Strassenabgabe und zählt nicht (siehe model.js). */
 function revenuePerPerson(price, scale) {
   const f = (scale === undefined) ? 1 : scale;
   return MODEL.sources.reduce((s, q) => s + q.t * f * topUp(price, q.paid), 0);

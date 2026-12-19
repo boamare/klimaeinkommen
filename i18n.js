@@ -40,7 +40,7 @@ de: {
 
 /* --- Teil 2: Was teurer wird --- */
 "teuer.h":"Wie viel Sie mehr ausgeben, hängt von Ihnen ab",
-"teuer.lede":"Hier kommt die Überraschung: Tanken wird nicht teurer. Benzin und Diesel tragen über die Mineralölsteuer heute schon rund 330 Franken pro Tonne, Heizöl und Gas über die CO₂-Abgabe 120. Erhoben wird nur die Differenz zum einheitlichen Preis — wer heute schon zahlt, zahlt also nichts oder wenig dazu. Teurer wird, was heute gratis davonkommt: Fliegen, Rindfleisch, Crevetten und alles, was von weit her kommt.",
+"teuer.lede":"Teurer wird, was viel Treibhausgas verursacht: Fliegen, Rindfleisch, Crevetten, alles was von weit her kommt — und auch Benzin und Diesel. Angerechnet wird nur, was heute schon eine echte Klimaabgabe trägt, und das ist allein die CO₂-Abgabe auf Heizöl und Gas von 120 Franken pro Tonne. Die Mineralölsteuer zählt nicht dazu: Sie ist eine zweckgebundene Strassenverkehrsabgabe für Strassenbau und -unterhalt, kein Preis auf CO₂. Sie bleibt unverändert, wo sie ist.",
 "teuer.col1":"Was es verursacht",
 "teuer.col2":"Kostet mehr",
 "teuer.flug":"Flug Zürich–New York, hin und zurück",
@@ -54,11 +54,11 @@ de: {
 "teuer.benzin":"Ein Liter Benzin",
 "teuer.paid":"zahlt heute schon {v} Fr./t",
 "teuer.nothing":"unverändert",
-"teuer.note":"Je Tonne Treibhausgas, gerechnet mit dem Preis, den Sie oben eingestellt haben. Bei 100 Franken ändert sich an der Zapfsäule und auf der Heizrechnung gar nichts — beide liegen heute schon darüber oder gleichauf. Erst wenn der Preis über 120 steigt, wird Heizöl spürbar, und über 330 auch Benzin.",
+"teuer.note":"Je Tonne Treibhausgas, gerechnet mit dem Preis, den Sie oben eingestellt haben. Bei Heizöl und Gas wird nur die Differenz zur bestehenden CO₂-Abgabe von 120 Franken erhoben, spürbar wird das also erst darüber. Alles andere trägt heute keine Klimaabgabe und zahlt von Anfang an den vollen Preis, Benzin und Diesel eingeschlossen.",
 
 /* --- Teil 3: Wie Sie leben --- */
 "life.h":"Und jetzt Sie",
-"life.lede":"Schieben Sie die Regler dorthin, wo Sie heute stehen. Grün heisst wenig Emissionen, Rot heisst viel. Wer es genau wissen will, schaltet auf «Genau» um und gibt jede Kategorie einzeln ein. Dort steht bei jeder Kategorie, was sie Sie an Klimaabgaben kostet — heutige und neue zusammen. Da zeigt sich der grösste Hebel: Ein Benziner kostet rund 790 Franken im Jahr, ein Elektroauto keine 60. Diesen Unterschied gibt es schon heute, er fällt nur niemandem auf, weil er in der Mineralölsteuer versteckt ist.",
+"life.lede":"Schieben Sie die Regler dorthin, wo Sie heute stehen. Grün heisst wenig Emissionen, Rot heisst viel. Wer es genau wissen will, schaltet auf «Genau» um und gibt jede Kategorie einzeln ein. Dort steht bei jeder Kategorie, was sie Sie an Klimaabgaben kostet — heutige und neue zusammen. Da zeigt sich der grösste Hebel: Bei 100 Franken pro Tonne kostet ein Benziner mit 12'000 Kilometern rund 240 Franken im Jahr, ein Elektroauto 60. Bei 400 Franken sind es 960 gegenüber 240. Das Auto zu wechseln bringt mehr als jede andere einzelne Entscheidung.",
 
 "cat.food":"Fleisch und Käse",
 "cat.fly":"Fliegen, ganzer Haushalt",
@@ -161,7 +161,7 @@ de: {
 
 /* --- Teil 4: Unter dem Strich --- */
 "r.h":"Unter dem Strich",
-"r.paid":"Dazu zahlen Sie heute schon {v} an Mineralölsteuer und CO₂-Abgabe. Daran ändert das Klimaeinkommen nichts.",
+"r.paid":"Dazu zahlen Sie heute schon {v} an CO₂-Abgabe auf Brennstoffen. Daran ändert das Klimaeinkommen nichts.",
 "r.in":"Sie bekommen",
 "r.out":"Sie zahlen neu",
 "r.net":"Bleibt Ihnen",
@@ -213,7 +213,7 @@ de: {
 "why.1h":"Drei Viertel unserer Emissionen entstehen im Ausland",
 "why.1p":"Bei der Herstellung der Dinge, die wir kaufen. Dort kosten sie heute fast nichts. Die Schweizer Klimapolitik erfasst also höchstens ein Viertel des Problems.",
 "why.2h":"Was der Ausstoss kostet, ist reine Glückssache",
-"why.2p":"Benzin und Diesel tragen rund 330 Franken pro Tonne, Heizöl und Gas 120 — und bei 28 Prozent der Emissionen kostet der Ausstoss überhaupt nichts. Das ist kein Plan, das ist ein Flickenteppich.",
+"why.2p":"Heizöl und Gas tragen 120 Franken pro Tonne. Treibstoffe tragen nichts — die Mineralölsteuer ist eine Strassenabgabe, kein CO₂-Preis. Und für den weitaus grössten Teil der Emissionen kostet der Ausstoss überhaupt nichts. Das ist kein Plan, das ist ein Flickenteppich.",
 "why.3h":"Wir sind nicht zu lasch, sondern zu ungleich",
 "why.3p":"Von 78 untersuchten Ländern erhebt die Schweiz im Schnitt am meisten auf Treibhausgase. Es geht nicht um mehr. Es geht darum, dass alle gleich behandelt werden und niemand gratis davonkommt.",
 "why.4h":"Ab 2031 soll die Rückzahlung ganz wegfallen",
@@ -245,7 +245,7 @@ de: {
 "faq.q1":"Das ist doch einfach eine neue Steuer.",
 "faq.a1":"Nein. Bei einer Steuer behält der Staat das Geld und gibt es aus. Hier behält er nichts: alles geht zurück an die Bevölkerung, abzüglich zwei Prozent für Verwaltung und Härtefälle. Genau darin unterscheidet sich der Vorschlag vom staatlichen Klimafonds, den die Stimmbevölkerung im März 2026 mit 70,7 Prozent Nein abgelehnt hat.",
 "faq.q2":"Auf dem Land zahlt man doch sicher drauf.",
-"faq.a2":"Die Modellrechnung sagt etwas anderes: In der Stadt gewinnen 75 Prozent der Haushalte, auf dem Land 71. Der Unterschied ist klein, weil alle Quellen erfasst werden, nicht nur Benzin. Wer weiter fährt, wohnt dafür oft kleiner, kauft weniger und fliegt seltener.",
+"faq.a2":"Die Modellrechnung sagt etwas anderes: Stadt und Land liegen nahe beieinander. Der Grund ist, dass alle Quellen erfasst werden und nicht nur das Auto. Wer weiter fährt, wohnt dafür oft kleiner, kauft weniger und fliegt seltener. Spürbar weniger bleibt nur Haushalten mit sehr hoher Fahrleistung.",
 "faq.q3":"Und wenn es mich trotzdem hart trifft?",
 "faq.a3":"Rund 0,1 Prozent der Haushalte verlieren mehr als fünf Prozent ihres Einkommens — etwa 3'400 Haushalte. Für sie ist ein Übergangsfonds vorgesehen, der sie drei Jahre lang stützt, finanziert aus den zwei Prozent, die vom Ertrag abgezogen werden. Das ist eine überschaubare Zahl von Fällen, nicht ein neuer Sozialapparat.",
 "faq.q4":"Das gibt doch einen riesigen Bürokratie-Apparat.",
@@ -275,7 +275,7 @@ de: {
 /* Quellen */
 "src.h2":"Woher die Zahlen kommen",
 "src.lede":"Alle Zahlen stammen aus öffentlichen Quellen oder aus der laufenden Machbarkeitsstudie. Wo gerechnet wurde, steht es dabei.",
-"src.model":"Wie gerechnet wird: Erhoben wird nur die Differenz zwischen dem einheitlichen Preis und dem, was eine Quelle heute schon trägt. Benzin und Diesel tragen über Mineralölsteuer und Zuschlag rund 330 Franken pro Tonne, Heizöl und Gas über die CO₂-Abgabe 120 Franken, alles Übrige nichts. Die bestehenden Abgaben bleiben, wo sie sind — die Mineralölsteuer also beim Strassenfonds. In den Topf des Klimaeinkommens fliesst nur der Aufschlag, und der geht vollständig zurück: Was alle einzahlen, ist genau das, was ausbezahlt wird. Bei 100 Franken pro Tonne sind das rund 740 Franken pro Erwachsenem und Jahr. Gerechnet wird mit 10,2 Tonnen pro Person und Jahr für den Schweizer Verbrauch, aufgeteilt in 1,8 Tonnen Auto, 1,3 Tonnen fossile Heizung und 7,1 Tonnen Übriges, dazu 9 Millionen Einwohner, zwei Prozent Abzug für Verwaltung und Härtefallfonds und 8,46 Millionen Auszahleinheiten. Die Rechnung nimmt an, dass niemand sein Verhalten ändert — in Wirklichkeit sinken die Emissionen, und damit beides: Kosten und Rückzahlung.",
+"src.model":"Wie gerechnet wird: Erhoben wird nur die Differenz zwischen dem einheitlichen Preis und dem, was eine Quelle heute schon an echter Klimaabgabe trägt. Das ist allein die CO₂-Abgabe auf Heizöl und Gas, 120 Franken pro Tonne. Die Mineralölsteuer wird nicht angerechnet: Sie ist eine zweckgebundene Strassenverkehrsabgabe, erhoben auf dem Liter und bestimmt für Strassenbau und -unterhalt, und kein Preis auf CO₂. Benzin und Diesel zahlen deshalb den vollen Preis, während die Mineralölsteuer unverändert beim Strassenfonds bleibt. Was in den Topf fliesst, geht vollständig zurück: Was alle einzahlen, ist genau das, was ausbezahlt wird. Bei 100 Franken pro Tonne sind das rund 910 Franken pro Auszahleinheit und Jahr, bei 400 Franken rund 4'070. Gerechnet wird mit 10,2 Tonnen pro Person und Jahr für den Schweizer Verbrauch, aufgeteilt in 1,2 Tonnen Auto, 1,5 Tonnen fossile Heizung und 7,5 Tonnen Übriges, dazu 9 Millionen Einwohner, zwei Prozent Abzug für Verwaltung und Härtefallfonds und 8,46 Millionen Auszahleinheiten. Die Rechnung nimmt an, dass niemand sein Verhalten ändert — in Wirklichkeit sinken die Emissionen, und damit beides: Kosten und Rückzahlung.",
 "src.1":"Landis, F. (2025): Verteilungswirkungen einer umfassenden Treibhausgas-Abgabe in der Schweiz, Swiss Journal of Economics and Statistics.",
 "src.2":"Cleantech21 (2024): The Climate Incentive, Executive Summary — Auszahlungsmodell, Anteil der Gewinner, Stadt-Land-Vergleich, Härtefälle, Preispfad.",
 "src.3":"BAFU: Treibhausgasinventar der Schweiz, und CO₂-Abgabe für Privatpersonen.",
@@ -325,7 +325,7 @@ en: {
 
 /* --- Part 2: what gets more expensive --- */
 "teuer.h":"How much more you spend is up to you",
-"teuer.lede":"Here is the surprise: filling up does not get more expensive. Through fuel duty, petrol and diesel already carry around 330 francs per tonne today, heating oil and gas carry 120 through the CO₂ levy. Only the difference to the uniform price is charged — so whoever already pays adds little or nothing. What gets more expensive is what gets off free today: flying, beef, prawns and anything shipped from far away.",
+"teuer.lede":"What gets more expensive is what causes a lot of greenhouse gas: flying, beef, prawns, anything shipped from far away — and petrol and diesel too. Credit is given only for what already carries a genuine climate charge today, and that is the CO₂ levy on heating oil and gas alone, at 120 francs per tonne. Fuel duty does not count: it is an earmarked road levy for building and maintaining roads, charged on the litre, not a price on CO₂. It stays exactly where it is.",
 "teuer.col1":"What it causes",
 "teuer.col2":"Costs more",
 "teuer.flug":"Flight Zurich–New York, return",
@@ -339,11 +339,11 @@ en: {
 "teuer.benzin":"One litre of petrol",
 "teuer.paid":"already pays {v} fr./t today",
 "teuer.nothing":"unchanged",
-"teuer.note":"Per tonne of greenhouse gas, at the price you set above. At 100 francs nothing changes at the pump or on the heating bill — both already sit at or above that level. Only above 120 does heating oil start to bite, and above 330 petrol.",
+"teuer.note":"Per tonne of greenhouse gas, at the price you set above. For heating oil and gas only the difference to the existing CO₂ levy of 120 francs is charged, so it starts to bite above that. Everything else carries no climate charge today and pays the full price from the start, petrol and diesel included.",
 
 /* --- Part 3: how you live --- */
 "life.h":"And now you",
-"life.lede":"Move the sliders to where you are today. Green means few emissions, red means many. If you want to know exactly, switch to \u00ABExactly\u00BB and enter each category on its own. Each category then shows what it costs you in climate levies — today's and new together. That is where the biggest lever shows: a petrol car costs around 790 francs a year, an electric one barely 60. That difference exists already today, it is just hidden inside fuel duty.",
+"life.lede":"Move the sliders to where you are today. Green means few emissions, red means many. If you want to know exactly, switch to \u00ABExactly\u00BB and enter each category on its own. Each category then shows what it costs you in climate levies — today's and new together. That is where the biggest lever shows: at 100 francs per tonne a petrol car driven 12,000 km costs around 240 francs a year, an electric one 60. At 400 francs it is 960 against 240. Changing the car does more than any other single decision.",
 
 "cat.food":"Meat and cheese",
 "cat.fly":"Flying, whole household",
@@ -446,7 +446,7 @@ en: {
 
 /* --- Part 4: bottom line --- */
 "r.h":"Bottom line",
-"r.paid":"On top of that you already pay {v} today in fuel duty and the CO₂ levy. The climate income does not change that.",
+"r.paid":"On top of that you already pay {v} today in the CO₂ levy on heating fuels. The climate income does not change that.",
 "r.in":"You receive",
 "r.out":"You newly pay",
 "r.net":"You keep",
@@ -495,7 +495,7 @@ en: {
 "why.1h":"Three quarters of our emissions happen abroad",
 "why.1p":"In making the things we buy. There they cost almost nothing today. So Swiss climate policy covers at most a quarter of the problem.",
 "why.2h":"What emitting costs is pure chance",
-"why.2p":"Petrol and diesel carry around 330 francs per tonne, heating oil and gas 120 — and for 28 per cent of emissions, emitting costs nothing at all. That is not a plan, it is a patchwork.",
+"why.2p":"Heating oil and gas carry 120 francs per tonne. Motor fuels carry nothing — fuel duty is a road levy, not a price on CO₂. And for by far the largest share of emissions, emitting costs nothing at all. That is not a plan, it is a patchwork.",
 "why.3h":"We are not too lax, we are too uneven",
 "why.3p":"Of 78 countries studied, Switzerland charges the most on greenhouse gases on average. This is not about more. It is about treating everyone the same and letting nobody off for free.",
 "why.4h":"From 2031 the repayment is set to disappear",
@@ -524,7 +524,7 @@ en: {
 "faq.q1":"This is just a new tax.",
 "faq.a1":"No. With a tax the state keeps the money and spends it. Here it keeps nothing: everything goes back to the population, minus two per cent for administration and hardship cases. That is exactly what separates this proposal from the state climate fund that voters rejected in March 2026 with 70.7 per cent against.",
 "faq.q2":"Surely people in the countryside pay in.",
-"faq.a2":"The model says otherwise: in cities 75 per cent of households win, in the countryside 71. The gap is small because all sources are covered, not just petrol. People who drive further often live in smaller homes, buy less and fly less often.",
+"faq.a2":"The model says otherwise: town and country sit close together. The reason is that all sources are covered, not just the car. People who drive further often live in smaller homes, buy less and fly less often. Only households that drive a great deal are left noticeably worse off.",
 "faq.q3":"And if it hits me hard anyway?",
 "faq.a3":"Around 0.1 per cent of households lose more than five per cent of their income — roughly 3,400 households. A transition fund supports them for three years, financed from the two per cent deducted from revenue. That is a manageable number of cases, not a new welfare apparatus.",
 "faq.q4":"This will create a huge bureaucracy.",
@@ -552,7 +552,7 @@ en: {
 
 "src.h2":"Where the numbers come from",
 "src.lede":"All figures come from public sources or from the ongoing feasibility study. Where something was calculated, it says so.",
-"src.model":"How the calculation works: only the difference between the uniform price and what a source already carries today is charged. Through fuel duty and its surcharge, petrol and diesel carry around 330 francs per tonne, heating oil and gas carry 120 francs through the CO₂ levy, everything else carries nothing. The existing levies stay where they are — fuel duty with the road fund. Only the top-up flows into the climate income pot, and that goes back in full: what everyone pays in is exactly what gets paid out. At 100 francs per tonne that is around 740 francs per adult per year. The calculation assumes 10.2 tonnes per person per year for Swiss consumption, split into 1.8 tonnes for cars, 1.3 tonnes for fossil heating and 7.1 tonnes for everything else, plus 9 million residents, a two per cent deduction for administration and the hardship fund, and 8.46 million payout units. It assumes nobody changes their behaviour — in reality emissions fall, and with them both costs and repayment.",
+"src.model":"How the calculation works: only the difference between the uniform price and what a source already carries today as a genuine climate charge is levied. That is the CO₂ levy on heating oil and gas alone, 120 francs per tonne. Fuel duty is not credited: it is an earmarked road levy, charged on the litre and destined for building and maintaining roads, and not a price on CO₂. Petrol and diesel therefore pay the full price, while fuel duty stays untouched with the road fund. What flows into the pot goes back in full: what everyone pays in is exactly what gets paid out. At 100 francs per tonne that is around 910 francs per payout unit per year, and around 4,070 at 400 francs. The calculation assumes 10.2 tonnes per person per year for Swiss consumption, split into 1.2 tonnes for cars, 1.5 tonnes for fossil heating and 7.5 tonnes for everything else, plus 9 million residents, a two per cent deduction for administration and the hardship fund, and 8.46 million payout units. It assumes nobody changes their behaviour — in reality emissions fall, and with them both costs and repayment.",
 "src.1":"Landis, F. (2025): Distributional effects of a comprehensive greenhouse gas levy in Switzerland, Swiss Journal of Economics and Statistics.",
 "src.2":"Cleantech21 (2024): The Climate Incentive, Executive Summary — payout model, share of winners, city/countryside comparison, hardship cases, price path.",
 "src.3":"FOEN: Swiss greenhouse gas inventory, and CO₂ levy for private individuals.",

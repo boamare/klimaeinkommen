@@ -16,23 +16,34 @@ const MODEL = {
   minPrice:  100,
   maxPrice:  400,
 
-  /* Auffüll-Logik: Erhoben wird nur die Differenz zum einheitlichen Preis.
-     Was eine Quelle heute schon trägt, bleibt wo es ist — die Mineralölsteuer
-     also beim Strassenfonds. In den Topf des Klimaeinkommens fliesst darum
-     nur der Aufschlag. Aufteilung der 10,2 t pro Person und Jahr: */
+  /* Auffüll-Logik: Erhoben wird nur die Differenz zwischen dem einheitlichen
+     Preis und dem, was eine Quelle heute schon an echten Klimaabgaben trägt.
+
+     Entscheidend ist, was als Klimaabgabe zählt. Die Mineralölsteuer ist
+     KEINE: Sie ist eine Strassenverkehrsabgabe, zweckgebunden für Strassen-
+     bau und -unterhalt, erhoben auf dem Liter und nicht auf der Tonne CO2.
+     Sie darf deshalb nicht als bezahlter CO2-Preis angerechnet werden.
+     Benzin und Diesel tragen heute also nichts an Klimaabgaben und zahlen
+     den vollen Preis. Die Mineralölsteuer bleibt davon unberührt, wo sie ist.
+
+     Angerechnet wird nur die CO2-Abgabe auf Brennstoffen, die tatsächlich
+     eine Klimaabgabe ist und bereits pro Kopf rückverteilt wird.
+
+     Aufteilung der 10,2 t pro Person und Jahr: */
   sources: [
-    { t: 1.2, paid: 330 },   // Auto, Benzin und Diesel
-    { t: 1.5, paid: 120 },   // fossile Heizung
+    { t: 1.2, paid: 0   },   // Auto, Benzin und Diesel — keine Klimaabgabe heute
+    { t: 1.5, paid: 120 },   // fossile Heizung — CO2-Abgabe
     { t: 7.5, paid: 0   }    // Fliegen, Ernährung, Güter, Strom, Bau
   ]
 };
 
-/* Was eine Quelle heute schon an Klimaabgaben trägt, in Franken pro Tonne.
-   Benzin  76,82 Rp./l Mineralölsteuer + Zuschlag, bei 2,33 kg CO2/l  → rund 330
-   Diesel  79,57 Rp./l, bei 2,65 kg CO2/l                             → rund 300
-   Heizöl und Gas: CO2-Abgabe, seit 2022                              → 120
-   Quellen: BAZG Mineralölsteuer, BAFU CO2-Abgabe                               */
-const PAID = { fuel: 330, heat: 120, none: 0 };
+/* Was eine Quelle heute schon an echten Klimaabgaben trägt, in Franken je Tonne.
+   Treibstoffe: nichts. Die Mineralölsteuer (Benzin 76,82 Rp./l, Diesel
+   79,57 Rp./l) ist eine zweckgebundene Strassenverkehrsabgabe und kein
+   CO2-Preis — sie fliesst in den Strassenfonds, nicht an die Bevölkerung.
+   Heizöl und Gas: CO2-Abgabe, seit 2022                               → 120
+   Quelle: BAFU CO2-Abgabe                                                     */
+const PAID = { fuel: 0, heat: 120, none: 0 };
 
 /* ============================================================
    Emissionsfaktoren für den Rechner
@@ -95,7 +106,12 @@ const DETAIL = {
 
   car: {
     per: "house",
-    sectorPaid: PAID.fuel,          // siehe Kommentar bei heat
+    /* Treibstoffe tragen heute keine Klimaabgabe (siehe PAID oben), darum
+       ist hier nichts anzurechnen: jede Antriebsart zahlt den vollen Preis
+       auf ihre eigenen Emissionen. Die saubere Wahl bleibt damit von selbst
+       die günstigere — ein Elektroauto verursacht ein Viertel der Emissionen
+       eines Benziners und zahlt entsprechend ein Viertel. */
+    sectorPaid: PAID.fuel,
     paidBy: { none:PAID.none, ev:PAID.none, hybrid:PAID.fuel,
               petrol:PAID.fuel, diesel:PAID.fuel },
     fields: [

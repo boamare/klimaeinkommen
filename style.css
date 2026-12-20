@@ -137,8 +137,8 @@ section:first-of-type{border-top:0}
 .slip-amt{display:flex;align-items:baseline;gap:7px;padding:18px 0 4px;color:var(--plus)}
 .slip-amt .sign,.po-sign{
   display:inline-flex;align-items:center;justify-content:center;align-self:center;flex:none;
-  width:40px;height:40px;border-radius:50%;background:var(--yellow);color:var(--ink);
-  font-size:1.75rem;font-weight:700;line-height:1}
+  width:40px;height:40px;border-radius:50%;background:var(--yellow);color:var(--ink);line-height:0}
+.slip-amt .sign svg,.po-sign svg{display:block;width:58%;height:58%;fill:currentColor}
 .slip-amt .val{font-size:3rem;font-weight:700;letter-spacing:-0.035em;line-height:1}
 .slip-amt .cur{font-size:1rem;font-weight:600;color:var(--ink2);align-self:flex-end;padding-bottom:5px}
 .slip-for{font-size:.875rem;color:var(--ink2)}
@@ -160,7 +160,7 @@ section:first-of-type{border-top:0}
 }
 .po-label{font-size:.875rem;font-weight:600;color:var(--ink2)}
 .po-amt{display:flex;align-items:center;gap:10px;color:var(--plus);margin:6px 0 2px}
-.po-sign{width:34px;height:34px;font-size:1.5rem}
+.po-sign{width:34px;height:34px}
 .po-val{font-size:3.25rem;font-weight:700;letter-spacing:-0.035em;line-height:1}
 @media(max-width:400px){.po-val{font-size:2.75rem}}
 .po-unit{font-size:.9375rem;font-weight:600;color:var(--ink2)}

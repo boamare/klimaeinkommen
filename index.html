@@ -3,9 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Klimaeinkommen Schweiz</title>
-<meta name="description" content="">
+<title>Klimaeinkommen Schweiz — jeden Monat Geld zurück</title>
+<meta name="description" content="Treibhausgase bekommen einen Preis. Das ganze Geld geht an die Bevölkerung zurück, jeden Monat, für alle gleich viel. Rund sieben von zehn Haushalten bekommen mehr zurück, als sie zahlen. Rechnen Sie nach.">
+<meta name="theme-color" content="#009F4E">
+<link rel="canonical" href="https://klima-einkommen.ch/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Klimaeinkommen">
+<meta property="og:locale" content="de_CH">
+<meta property="og:url" content="https://klima-einkommen.ch/">
+<meta property="og:title" content="Klimaeinkommen Schweiz — jeden Monat Geld zurück">
+<meta property="og:description" content="Treibhausgase bekommen einen Preis. Das Geld geht jeden Monat an die Bevölkerung zurück, für alle gleich viel. Rechnen Sie nach, was es für Ihren Haushalt bedeutet.">
+<meta property="og:image" content="https://klima-einkommen.ch/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Klimaeinkommen: Treibhausgase kosten. Das Geld kommt zu Ihnen zurück.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,6 +40,17 @@
       <a class="join" href="#kontakt" data-i18n="nav.join"></a>
     </div>
   </div>
+  <nav class="jump" id="jump" data-i18n-aria="nav.label">
+    <div class="wrap">
+      <a href="#rechner" data-i18n="nav.calc"></a>
+      <a href="#ablauf" data-i18n="nav.how"></a>
+      <a href="#wer" data-i18n="nav.who"></a>
+      <a href="#warum" data-i18n="nav.why"></a>
+      <a href="#preis" data-i18n="nav.path"></a>
+      <a href="#machbar" data-i18n="nav.do"></a>
+      <a href="#einwaende" data-i18n="nav.faq"></a>
+    </div>
+  </nav>
 </div>
 
 <main id="top">
@@ -130,11 +155,18 @@
         <div class="r-row r-net" id="rNetRow"><span data-i18n="r.net"></span><b id="rNet"></b></div>
         <div class="r-verdict" id="rVerdict"></div>
         <div class="r-year" id="rYear"></div>
+        <div class="r-share">
+          <button type="button" class="share-btn" id="shareBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg><span data-i18n="share.btn"></span></button>
+          <span class="share-ok" id="shareOk" role="status"></span>
+        </div>
       </div>
     </div>
 
     <p class="note text" id="rFoot"></p>
-    <p class="note text" data-i18n="src.model"></p>
+    <details class="method text">
+      <summary data-i18n="method.sum"></summary>
+      <p data-i18n="src.model"></p>
+    </details>
   </div>
 </section>
 
@@ -203,15 +235,13 @@
     <p class="lede text" data-i18n="path.lede"></p>
 
     <div class="chart">
-      <div class="chart-h" data-i18n="path.c1h"></div>
-      <div class="chart-s" data-i18n="path.c1s"></div>
-      <div class="cols" id="priceCols"></div>
-    </div>
-
-    <div class="chart">
-      <div class="chart-h" data-i18n="path.c2h"></div>
-      <div class="chart-s" data-i18n="path.c2s"></div>
-      <div class="cols" id="backCols"></div>
+      <div class="chart-h" data-i18n="path.ch"></div>
+      <div class="chart-s" data-i18n="path.cs"></div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="lg-bar"></i><span data-i18n="path.l1"></span></span>
+        <span><i class="lg-line"></i><span data-i18n="path.l2"></span></span>
+      </div>
+      <div class="pathchart" id="pathChart"></div>
     </div>
 
     <div class="chart text">

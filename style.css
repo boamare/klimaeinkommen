@@ -8,7 +8,7 @@
   --card:#FFFFFF;
   --ink:#101A17;
   --ink2:#55635F;
-  --ink3:#8A9793;
+  --ink3:#5F6B67;        /* 4.9:1 auch auf Hellgrün */
   --rule:#D9DEDB;
   --rule2:#EAEEEC;
 
@@ -272,7 +272,7 @@ input[type=range]::-moz-range-thumb{
 .scale{display:flex;justify-content:space-between;font-size:.75rem;color:var(--ink3);margin-top:2px}
 
 /* Ergebnis */
-.result{position:sticky;top:78px;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.result{position:sticky;top:124px;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
 @media(max-width:900px){.result{position:static}}
 .r-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:16px 20px;border-bottom:1px solid var(--rule2)}
 .r-row span{font-size:.875rem;color:var(--ink2)}
@@ -464,6 +464,64 @@ footer p{margin-bottom:6px;max-width:72ch}
 
 .who{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px;color:var(--ink2)}
 .who p{margin:2px 0 0}
+
+/* ---------- Sprungmarken ---------- */
+
+.jump{border-top:1px solid var(--rule2)}
+.jump .wrap{display:flex;gap:4px;height:42px;align-items:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.jump .wrap::-webkit-scrollbar{display:none}
+.jump a{flex:none;font-size:.875rem;font-weight:500;color:var(--ink2);text-decoration:none;
+  padding:6px 11px;border-radius:99px;white-space:nowrap}
+.jump a:hover{color:var(--ink);background:var(--tint)}
+.jump a[aria-current="true"]{background:var(--green);color:#fff;font-weight:700}
+section[id]{scroll-margin-top:118px}
+@media(max-width:480px){.jump .wrap{padding:0 12px}}
+
+/* ---------- Piktogramme ---------- */
+
+.ico{flex:none;color:var(--green-d)}
+.sl-name{display:flex;align-items:center;gap:8px}
+.te-left{display:flex;align-items:flex-start;gap:12px;min-width:0}
+.te-left .ico{margin-top:1px}
+
+/* ---------- Methodik aufklappbar ---------- */
+
+.method{margin-top:18px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.method summary{cursor:pointer;list-style:none;padding:13px 30px 13px 0;position:relative;
+  font-size:.9375rem;font-weight:600;color:var(--green-d)}
+.method summary::-webkit-details-marker{display:none}
+.method summary::after{content:"";position:absolute;right:6px;top:50%;width:8px;height:8px;
+  border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;
+  transform:translateY(-70%) rotate(45deg);transition:transform .18s}
+.method[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.method p{font-size:.875rem;line-height:1.6;color:var(--ink2);padding-bottom:16px}
+
+/* ---------- Gemeinsames Diagramm Preispfad ---------- */
+
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.8125rem;color:var(--ink2);margin-bottom:14px}
+.legend>span{display:flex;align-items:center;gap:8px}
+.lg-bar{width:13px;height:13px;border-radius:2px;background:var(--green-l)}
+.lg-line{width:20px;height:4px;border-radius:2px;background:var(--ink);position:relative}
+.lg-line::after{content:"";position:absolute;left:5px;top:-4px;width:8px;height:8px;border-radius:50%;
+  background:var(--yellow);box-shadow:0 0 0 2px var(--ink)}
+.pathchart{width:100%;overflow:hidden}
+.pathchart svg{display:block;max-width:100%;height:auto}
+.pc-grid{stroke:var(--rule);stroke-width:1}
+.pc-ax{font-size:12px;fill:var(--ink3)}
+.pc-yr{font-size:13px;font-weight:600;fill:var(--ink)}
+.pc-bar{fill:var(--green-l)}
+.pc-line{fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.pc-dot{fill:var(--yellow);stroke:var(--ink);stroke-width:2.5}
+.pc-val{font-size:13px;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+
+/* ---------- Ergebnis teilen ---------- */
+
+.r-share{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px 20px 18px;border-top:1px solid var(--rule2)}
+.share-btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:.9375rem;font-weight:600;
+  padding:10px 16px;border-radius:var(--r);background:var(--card);color:var(--green-d);
+  border:2px solid var(--green);cursor:pointer}
+.share-btn:hover{background:var(--tint)}
+.share-ok{font-size:.8125rem;color:var(--ink2)}
 
 /* Work-in-progress banner */
 .wip-banner{background:#b3261e;color:#fff;text-align:center;padding:22px 16px 20px;line-height:1.2}

@@ -163,6 +163,27 @@ const chf = v => nf(Math.round(v)) + ".–";
 const $  = s => document.querySelector(s);
 const $$ = s => Array.prototype.slice.call(document.querySelectorAll(s));
 
+/* Piktogramme: Linien, 24er-Raster, Farbe über currentColor */
+const ICON_PATHS = {
+  plane: '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>',
+  meat:  '<path d="M15 4c3 0 5 2 5 5 0 4-4 7-9 9-3 1-6 0-6-3 0-2 1-3 3-4 2-1 2-3 3-5 1-1.5 2-2 4-2z"/><circle cx="15" cy="9" r="2"/>',
+  fish:  '<path d="M3 12c3-4 8-5 12-3l4-3v12l-4-3c-4 2-9 1-12-3z"/><circle cx="8" cy="11" r=".6"/>',
+  cheese:'<path d="M3 18v-7l13-6 5 6v7z"/><path d="M3 11h18"/><circle cx="8" cy="14.5" r="1.2"/><circle cx="15" cy="15" r="1"/>',
+  bird:  '<path d="M10.2 13.8c-2.2-2.2-2.2-5.8 0-8s6.6-2.4 8.4-.6 1.6 6.2-.6 8.4-5.6 2.4-7.8.2z"/><path d="M10 14l-4 4"/><circle cx="4.8" cy="19.2" r="1.6"/>',
+  leaf:  '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l8-8"/>',
+  shirt: '<path d="M8 3 3 6l2 4 2-1v12h10V9l2 1 2-4-5-3c-1 1.5-2.5 2-4 2S9 4.5 8 3z"/>',
+  flame: '<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-6 1 1 1.5 2 2 3 1-2 1-4 1-7z"/>',
+  pump:  '<path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16"/><path d="M3 21h12M7 8h4"/><path d="M14 10h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V9l-3-3"/>',
+  car:   '<path d="M3 17v-4l2.2-5h13.6l2.2 5v4z"/><path d="M3 13h18"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/>',
+  bag:   '<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
+};
+const icon = name => '<svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" ' +
+  'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ' +
+  'aria-hidden="true" focusable="false">' + ICON_PATHS[name] + '</svg>';
+const ITEM_ICON = { flug:"plane", rind:"meat", crev:"fish", kaese:"cheese", poulet:"bird",
+                    gemuese:"leaf", tshirt:"shirt", oel:"flame", benzin:"pump" };
+const CAT_ICON  = { food:"meat", fly:"plane", heat:"flame", car:"car", stuff:"bag" };
+
 const SEV = ["#00733A", "#3E7F2A", "#8A6D00", "#B3540F", "#C81E21", "#9E1A1C"];
 const sevColor = (i, n) =>
   n <= 1 ? SEV[0] : SEV[Math.min(SEV.length - 1, Math.round(i / (n - 1) * (SEV.length - 1)))];
@@ -206,7 +227,8 @@ function buildSliders() {
     const wrap = document.createElement("div");
     wrap.className = "sl";
     wrap.innerHTML =
-      '<div class="sl-top"><label for="sl-' + cat + '" data-i18n="cat.' + cat + '"></label>' +
+      '<div class="sl-top"><span class="sl-name">' + icon(CAT_ICON[cat]) +
+      '<label for="sl-' + cat + '" data-i18n="cat.' + cat + '"></label></span>' +
       '<span class="sl-val" id="slv-' + cat + '"></span></div>' +
       '<input type="range" class="sl-range" id="sl-' + cat + '" min="0" max="' + (n-1) +
       '" step="1" value="' + state.level[cat] + '">' +
@@ -264,7 +286,8 @@ function buildTeuer() {
   ITEMS.forEach(function (it) {
     const row = document.createElement("div");
     row.className = "te-row";
-    row.innerHTML = '<div class="te-name"><span></span><em id="tp-' + it.key + '"></em></div>' +
+    row.innerHTML = '<div class="te-left">' + icon(ITEM_ICON[it.key] || "bag") +
+                    '<div class="te-name"><span></span><em id="tp-' + it.key + '"></em></div></div>' +
                     '<div class="te-val" id="tv-' + it.key + '"></div>';
     box.appendChild(row);
   });
@@ -288,27 +311,51 @@ function buildHousehold() {
 const YEARS = [2028, 2030, 2035, 2040, 2045, 2050];
 
 function buildColumns() {
+  const box = $("#pathChart");
+  if (!box) return;
   const prices = YEARS.map(priceIn);
+  const back = YEARS.map((y,i) => 3 * rebatePerUnit(prices[i], pathScale(y)) / 12);
+
+  const W = Math.max(300, Math.round(box.clientWidth || 640));
+  const narrow = W < 560;
+  const H = narrow ? 250 : 300;
+  const L = narrow ? 34 : 44, R = narrow ? 34 : 44, T = 22, B = 40;
+  const pw = W - L - R, ph = H - T - B;
   const maxP = Math.max.apply(null, prices);
-  const pc = $("#priceCols"); pc.innerHTML = "";
+  const maxB = Math.ceil(Math.max.apply(null, back) / 50) * 50 || 50;
+  const slot = pw / YEARS.length, bw = Math.min(64, slot * 0.58);
+  const yP = v => T + ph - v / maxP * ph;
+  const yB = v => T + ph - v / maxB * ph;
+  const cx = i => L + slot * (i + 0.5);
+  const f = v => Math.round(v * 10) / 10;
+
+  let g = "";
+  [0, 0.5, 1].forEach(function (q) {
+    const y = f(T + ph - q * ph);
+    g += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '" class="pc-grid"/>' +
+         '<text x="' + (L - 8) + '" y="' + (y + 4) + '" class="pc-ax" text-anchor="end">' + Math.round(maxP * q) + '</text>' +
+         '<text x="' + (W - R + 8) + '" y="' + (y + 4) + '" class="pc-ax">' + Math.round(maxB * q) + '</text>';
+  });
   YEARS.forEach(function (y, i) {
-    const el = document.createElement("div");
-    el.className = "col";
-    el.innerHTML = '<div class="cv">' + prices[i] + '</div><div class="cb" style="height:' +
-      (prices[i] / maxP * 100) + '%"></div><div class="cl">' + y + '</div>';
-    pc.appendChild(el);
+    const top = f(yP(prices[i]));
+    g += '<rect x="' + f(cx(i) - bw / 2) + '" y="' + top + '" width="' + f(bw) + '" height="' + f(T + ph - top) +
+         '" rx="2" class="pc-bar"/>' +
+         '<text x="' + f(cx(i)) + '" y="' + (H - B + 18) + '" class="pc-yr" text-anchor="middle">' + y + '</text>' +
+         '<text x="' + f(cx(i)) + '" y="' + (H - B + 33) + '" class="pc-ax" text-anchor="middle">' + prices[i] + (narrow ? '' : ' Fr./t') + '</text>';
+  });
+  const pts = YEARS.map((y, i) => f(cx(i)) + "," + f(yB(back[i]))).join(" ");
+  g += '<polyline points="' + pts + '" class="pc-line"/>';
+  YEARS.forEach(function (y, i) {
+    const yy = f(yB(back[i]));
+    g += '<circle cx="' + f(cx(i)) + '" cy="' + yy + '" r="6" class="pc-dot"/>' +
+         '<text x="' + f(cx(i)) + '" y="' + (yy - 12) + '" class="pc-val" text-anchor="middle">' + nf(back[i]) + '</text>';
   });
 
-  const back = YEARS.map((y,i) => 3 * rebatePerUnit(prices[i], pathScale(y)) / 12);
-  const maxB = Math.max.apply(null, back);
-  const bc = $("#backCols"); bc.innerHTML = "";
-  YEARS.forEach(function (y, i) {
-    const el = document.createElement("div");
-    el.className = "col alt";
-    el.innerHTML = '<div class="cv">' + nf(back[i]) + '</div><div class="cb" style="height:' +
-      (back[i] / maxB * 100) + '%"></div><div class="cl">' + y + '</div>';
-    bc.appendChild(el);
-  });
+  const list = YEARS.map((y, i) => y + ": " + nf(back[i])).join(", ");
+  const label = t("path.aria").replace("{p0}", prices[0]).replace("{y0}", YEARS[0])
+    .replace("{p1}", prices[prices.length - 1]).replace("{y1}", YEARS[YEARS.length - 1]).replace("{list}", list);
+  box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + label.replace(/"/g, "&quot;") + '">' + g + '</svg>';
 }
 
 /* Reihenfolge der Einwände: zuerst die häufigsten, dann der Umfang des
@@ -343,6 +390,10 @@ function applyText() {
   $$("[data-i18n]").forEach(function (el) {
     const v = I18N[LANG][el.getAttribute("data-i18n")];
     if (v !== undefined) el.textContent = v;
+  });
+  $$("[data-i18n-aria]").forEach(function (el) {
+    const v = I18N[LANG][el.getAttribute("data-i18n-aria")];
+    if (v !== undefined) el.setAttribute("aria-label", v);
   });
   $$("[data-lang]").forEach(function (b) {
     const on = b.dataset.lang === LANG;
@@ -467,6 +518,61 @@ function heroSlip() {
   })(t0);
 }
 
+/* ============ Ergebnis teilen ============ */
+
+const SHARE_URL = "https://klima-einkommen.ch/";
+
+function householdText() {
+  const a = state.adults, k = state.kids, de = LANG === "de";
+  const ad = de ? (a === 1 ? "1 erwachsene Person" : a + " Erwachsene") : (a === 1 ? "1 adult" : a + " adults");
+  if (!k) return ad;
+  const ch = de ? (k === 1 ? "1 Kind" : k + " Kinder") : (k === 1 ? "1 child" : k + " children");
+  return ad + ", " + ch;
+}
+
+function shareResult() {
+  const r = compute();
+  const net = (r.netM >= 0 ? "+" : "−") + nf(Math.abs(Math.round(r.netM)));
+  const text = t("share.text").replace("{hh}", householdText())
+    .replace("{in}", nf(Math.round(r.inM))).replace("{net}", net);
+  const ok = $("#shareOk");
+  const say = m => { ok.textContent = m; setTimeout(() => { ok.textContent = ""; }, 4000); };
+  if (navigator.share) {
+    navigator.share({ title: t("meta.title"), text: text, url: SHARE_URL }).catch(function () {});
+    return;
+  }
+  const full = text + " " + SHARE_URL;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(full).then(() => say(t("share.done")), () => say(t("share.fail")));
+  } else {
+    say(t("share.fail"));
+  }
+}
+
+/* ============ Sprungmarken: aktiver Abschnitt ============ */
+
+function watchSections() {
+  const links = $$("#jump a");
+  if (!links.length || !("IntersectionObserver" in window)) return;
+  const byId = {};
+  links.forEach(a => { byId[a.getAttribute("href").slice(1)] = a; });
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      links.forEach(a => a.removeAttribute("aria-current"));
+      const a = byId[e.target.id];
+      if (a) {
+        a.setAttribute("aria-current", "true");
+        const nav = $("#jump .wrap");
+        if (nav && nav.scrollWidth > nav.clientWidth) {
+          nav.scrollTo({ left: a.offsetLeft - 16, behavior: "auto" });
+        }
+      }
+    });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  Object.keys(byId).forEach(function (id) { const s = document.getElementById(id); if (s) io.observe(s); });
+}
+
 /* ============ Start ============ */
 
 function setLang(l) {
@@ -479,7 +585,17 @@ function setLang(l) {
 }
 
 buildCounts(); buildSliders(); buildExact(); buildTeuer();
-applyText(); setMode("rough"); heroSlip();
+applyText(); setMode("rough"); heroSlip(); watchSections();
+
+$("#shareBtn").addEventListener("click", shareResult);
+if ("ResizeObserver" in window) {
+  let lastW = 0, tm = null;
+  new ResizeObserver(function (en) {
+    const w = Math.round(en[0].contentRect.width);
+    if (Math.abs(w - lastW) < 8) return;
+    lastW = w; clearTimeout(tm); tm = setTimeout(buildColumns, 80);
+  }).observe($("#pathChart"));
+}
 
 $$("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 $$("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));

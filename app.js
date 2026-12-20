@@ -184,7 +184,9 @@ const ITEM_ICON = { flug:"plane", rind:"meat", crev:"fish", kaese:"cheese", poul
                     gemuese:"leaf", tshirt:"shirt", oel:"flame", benzin:"pump" };
 const CAT_ICON  = { food:"meat", fly:"plane", heat:"flame", car:"car", stuff:"bag" };
 
-const SEV = ["#00733A", "#3E7F2A", "#8A6D00", "#B3540F", "#C81E21", "#9E1A1C"];
+/* Skala gut -> schlecht, fuer den dunklen Grund aufgehellt.
+   Die Werte auf Weiss waeren hier untergegangen (4.6 bis 7.6:1). */
+const SEV = ["#84B758", "#A9C44F", "#E0CE4A", "#EDB14C", "#E8834E", "#EF7E6B"];
 const sevColor = (i, n) =>
   n <= 1 ? SEV[0] : SEV[Math.min(SEV.length - 1, Math.round(i / (n - 1) * (SEV.length - 1)))];
 

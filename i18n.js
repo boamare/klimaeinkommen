@@ -9,7 +9,7 @@ de: {
 "meta.title":"Klimaeinkommen Schweiz — jeden Monat Geld zurück",
 "meta.desc":"Treibhausgase bekommen einen Preis. Das ganze Geld geht an die Bevölkerung zurück, jeden Monat, für alle gleich viel. Rund sieben von zehn Haushalten bekommen mehr zurück, als sie zahlen. Rechnen Sie nach.",
 
-"brand":"Klimaeinkommen",
+"brand":"Klimaeinkommen","brand.a":"Klima","brand.b":"einkommen",
 "lang.other":"Switch to English",
 
 /* Hero */
@@ -320,7 +320,7 @@ en: {
 "meta.title":"Climate Income Switzerland — money back every month",
 "meta.desc":"Greenhouse gases get a price. All of the money goes back to the population, every month, the same amount for everyone. Around seven in ten households get back more than they pay. Run the numbers.",
 
-"brand":"Climate Income",
+"brand":"Climate Income","brand.a":"Climate","brand.b":" Income",
 "lang.other":"Auf Deutsch lesen",
 
 "hero.h1":"Greenhouse gases cost money. The money comes back to you.",

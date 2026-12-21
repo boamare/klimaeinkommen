@@ -85,8 +85,10 @@ small{font-size:.8125rem}
   border-bottom:4px solid var(--green-l);
 }
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1875rem;letter-spacing:-0.015em;text-decoration:none;color:var(--green)}
-.brand:hover{color:var(--green)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1875rem;letter-spacing:-0.015em;text-decoration:none}
+/* Zweifarbig wie im Logo: Klima rot, einkommen tannengruen */
+.bm-a{color:var(--red)}
+.bm-b{color:var(--dark)}
 .brand-mark{flex:none}
 .bar-right{display:flex;align-items:center;gap:14px}
 .join{background:var(--yellow);color:var(--on-light);text-decoration:none;font-size:.875rem;font-weight:600;padding:8px 14px;border-radius:var(--r)}

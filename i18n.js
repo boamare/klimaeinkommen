@@ -64,7 +64,7 @@ de: {
 
 /* --- Teil 2: Was teurer wird --- */
 "teuer.h":"Wie viel Sie mehr ausgeben, hängt von Ihnen ab",
-"teuer.lede":"Teurer wird, was viel Treibhausgas verursacht: Fliegen, Rindfleisch, Crevetten, alles was von weit her kommt — und auch Benzin und Diesel. Angerechnet wird nur, was heute schon eine echte Klimaabgabe trägt, und das ist allein die CO₂-Abgabe auf Heizöl und Gas von 120 Franken pro Tonne. Die Mineralölsteuer zählt nicht dazu: Sie ist eine zweckgebundene Strassenverkehrsabgabe für Strassenbau und -unterhalt, kein Preis auf CO₂. Sie bleibt unverändert, wo sie ist.",
+"teuer.lede":"Teurer wird, was viel Treibhausgas verursacht: Fliegen, Rindfleisch, Crevetten, alles was von weit her kommt — und auch Benzin und Diesel.",
 "teuer.col1":"Was es verursacht",
 "teuer.col2":"Kostet mehr",
 "teuer.flug":"Flug Zürich–New York, hin und zurück",
@@ -82,7 +82,7 @@ de: {
 
 /* --- Teil 3: Wie Sie leben --- */
 "life.h":"Und jetzt Sie",
-"life.lede":"Schieben Sie die Regler dorthin, wo Sie heute stehen. Grün heisst wenig Emissionen, Rot heisst viel. Wer es genau wissen will, schaltet auf «Genau» um und gibt jede Kategorie einzeln ein. Dort steht bei jeder Kategorie, was sie Sie an Klimaabgaben kostet — heutige und neue zusammen. Da zeigt sich der grösste Hebel: Bei 100 Franken pro Tonne kostet ein Benziner mit 12'000 Kilometern rund 240 Franken im Jahr, ein Elektroauto 60. Bei 400 Franken sind es 960 gegenüber 240. Das Auto zu wechseln bringt mehr als jede andere einzelne Entscheidung.",
+"life.lede":"Schieben Sie die Regler dorthin, wo Sie heute stehen. Grün heisst wenig Emissionen, Rot heisst viel. Wer es genau wissen will, schaltet auf «Genau» um und gibt jede Kategorie einzeln ein.",
 
 "cat.food":"Fleisch und Käse",
 "cat.fly":"Fliegen, ganzer Haushalt",
@@ -286,8 +286,10 @@ de: {
 "faq.a9":"Jede Person mit Wohnsitz in der Schweiz. Erwachsene den vollen Betrag, Kinder die Hälfte, Alleinlebende das Anderthalbfache, weil ein Einpersonenhaushalt pro Kopf teurer ist. Zu klären bleibt der Umgang mit Grenzgängern, Kurzaufenthaltern und Auslandschweizern.",
 "faq.q11":"Warum nicht einfach bei den Emissionen im Inland bleiben?",
 "faq.a11":"Weil das höchstens ein Viertel des Problems löst. Drei Viertel der Schweizer Klimabelastung entstehen im Ausland, bei der Herstellung der Dinge, die wir kaufen. Ein System, das nur das Inland erfasst, hat zwei Schwächen: Es lässt den grössten Teil unberührt, und es verdrängt Produktion über die Grenze — was hier teurer wird, kauft man dann eben eingeführt. Darum gehören die importierten Emissionen dazu, über eine Abgabe an der Grenze. Das ist der aufwendigste Teil des Vorhabens und zugleich der, ohne den das Ganze keinen Sinn ergibt.",
+"faq.q12":"Benzin wird teurer. Zahlen Autofahrerinnen und Autofahrer nicht längst genug?",
+"faq.a12":"Sie zahlen heute viel an der Zapfsäule, aber nichts davon ist ein Preis auf CO₂. Die Mineralölsteuer ist eine zweckgebundene Strassenverkehrsabgabe: Sie wird auf dem Liter erhoben, nicht auf der Tonne, und sie finanziert Strassenbau und -unterhalt. Darum wird sie nicht an den Klimapreis angerechnet, und darum werden Benzin und Diesel tatsächlich teurer. Angerechnet wird allein die CO₂-Abgabe auf Heizöl und Gas von 120 Franken pro Tonne, denn das ist eine echte Klimaabgabe und sie wird heute schon pro Kopf zurückverteilt. Der Ausgleich kommt für alle gleich: Wer wenig fährt, gewinnt, wer sehr viel fährt, zahlt drauf. Ein Elektroauto verursacht rund ein Viertel der Emissionen eines Benziners und zahlt entsprechend ein Viertel.",
 "faq.q10":"Fehlt dann nicht Geld für Strassen und Bundeskasse?",
-"faq.a10":"Die Treibstoffsteuern bringen heute rund 4,4 Milliarden Franken im Jahr und finanzieren Strassen und einen Teil der Bundeskasse. Dieses Geld schrumpft ohnehin, weil immer mehr Autos elektrisch fahren. Die Treibstoffsteuern werden darum nicht einfach abgeschafft. Ob und wie weit sie an den Klimapreis angerechnet werden, ist eine der wichtigsten offenen Fragen.",
+"faq.a10":"Nein. Die Treibstoffsteuern bringen heute rund 4,4 Milliarden Franken im Jahr und bleiben unverändert dort, wo sie sind: bei Strassen und Bundeskasse. Der Klimapreis kommt daneben und fliesst vollständig an die Bevölkerung zurück. Das eine ersetzt das andere nicht. Dass die Einnahmen aus Treibstoffsteuern schrumpfen, weil immer mehr Autos elektrisch fahren, ist ein eigenes Problem und über das Klimaeinkommen nicht zu lösen.",
 
 /* Kontakt */
 "cta.h2":"Jetzt braucht es eine Volksinitiative",
@@ -374,7 +376,7 @@ en: {
 
 /* --- Part 2: what gets more expensive --- */
 "teuer.h":"How much more you spend is up to you",
-"teuer.lede":"What gets more expensive is what causes a lot of greenhouse gas: flying, beef, prawns, anything shipped from far away — and petrol and diesel too. Credit is given only for what already carries a genuine climate charge today, and that is the CO₂ levy on heating oil and gas alone, at 120 francs per tonne. Fuel duty does not count: it is an earmarked road levy for building and maintaining roads, charged on the litre, not a price on CO₂. It stays exactly where it is.",
+"teuer.lede":"What gets more expensive is what causes a lot of greenhouse gas: flying, beef, prawns, anything shipped from far away — and petrol and diesel too.",
 "teuer.col1":"What it causes",
 "teuer.col2":"Costs more",
 "teuer.flug":"Flight Zurich–New York, return",
@@ -392,7 +394,7 @@ en: {
 
 /* --- Part 3: how you live --- */
 "life.h":"And now you",
-"life.lede":"Move the sliders to where you are today. Green means few emissions, red means many. If you want to know exactly, switch to \u00ABExactly\u00BB and enter each category on its own. Each category then shows what it costs you in climate levies — today's and new together. That is where the biggest lever shows: at 100 francs per tonne a petrol car driven 12,000 km costs around 240 francs a year, an electric one 60. At 400 francs it is 960 against 240. Changing the car does more than any other single decision.",
+"life.lede":"Move the sliders to where you are today. Green means few emissions, red means many. If you want to know exactly, switch to \u00ABExactly\u00BB and enter each category on its own.",
 
 "cat.food":"Meat and cheese",
 "cat.fly":"Flying, whole household",
@@ -590,8 +592,10 @@ en: {
 "faq.a9":"Every person resident in Switzerland. Adults the full amount, children half, people living alone one and a half times as much, because a single-person household costs more per head. Still to be settled: cross-border commuters, short-term residents and Swiss citizens abroad.",
 "faq.q11":"Why not just stick to emissions inside Switzerland?",
 "faq.a11":"Because that solves at most a quarter of the problem. Three quarters of the Swiss climate impact arises abroad, in making the things we buy. A system covering only the domestic side has two weaknesses: it leaves the largest part untouched, and it pushes production across the border — whatever gets more expensive here simply gets imported instead. So the imported emissions belong in, through a charge at the border. It is the most demanding part of the project and at the same time the one without which the whole thing makes no sense.",
+"faq.q12":"Petrol gets more expensive. Do drivers not pay enough already?",
+"faq.a12":"They pay a great deal at the pump, but none of it is a price on CO₂. Fuel duty is an earmarked road levy: it is charged on the litre, not on the tonne, and it pays for building and maintaining roads. That is why it is not credited against the climate price, and why petrol and diesel do get more expensive. The only credit is the CO₂ levy on heating oil and gas, 120 francs per tonne, because that is a genuine climate charge and is already redistributed per head today. The rebate is the same for everyone: drive little and you gain, drive a great deal and you pay in. An electric car causes around a quarter of the emissions of a petrol one and pays a quarter accordingly.",
 "faq.q10":"Won't money be missing for roads and the federal budget?",
-"faq.a10":"Fuel taxes bring in around 4.4 billion francs a year today and fund roads and part of the federal budget. That money is shrinking anyway as more cars go electric. So fuel taxes will not simply be abolished. Whether and how far they count towards the climate price is one of the most important open questions.",
+"faq.a10":"No. Fuel taxes bring in around 4.4 billion francs a year and stay exactly where they are: with roads and the federal budget. The climate price comes alongside them and flows back to the population in full. One does not replace the other. That fuel tax revenue is shrinking as more cars run on electricity is a separate problem, and not one the climate income can solve.",
 
 "cta.h2":"Now it takes a popular initiative",
 "cta.p":"The parliamentary route is closed. The Council of States stopped the proposal in September 2025, and from 2031 the Federal Council wants to go the other way: cap the prices, spend the revenue itself, drop the repayment. That leaves the direct route.",

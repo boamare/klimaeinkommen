@@ -186,7 +186,9 @@ const CAT_ICON  = { food:"meat", fly:"plane", heat:"flame", car:"car", stuff:"ba
 
 /* Skala gut -> schlecht, fuer den dunklen Grund aufgehellt.
    Die Werte auf Weiss waeren hier untergegangen (4.6 bis 7.6:1). */
-const SEV = ["#84B758", "#A9C44F", "#E0CE4A", "#EDB14C", "#E8834E", "#EF7E6B"];
+/* Skala gut -> schlecht, abgestimmt auf den warmen Beige-Grund.
+   Alle Werte ueber 4.5:1, auch auf der helleren Karte. */
+const SEV = ["#00733A", "#36721E", "#7E6300", "#A44A08", "#C81E21", "#9E1A1C"];
 const sevColor = (i, n) =>
   n <= 1 ? SEV[0] : SEV[Math.min(SEV.length - 1, Math.round(i / (n - 1) * (SEV.length - 1)))];
 
@@ -362,7 +364,7 @@ function buildColumns() {
 
 /* Reihenfolge der Einwände: zuerst die häufigsten, dann der Umfang des
    Systems, dann die Umsetzung, zuletzt die grosse Frage nach dem Sinn. */
-const FAQ_ORDER = [1, 2, 3, 11, 7, 8, 5, 4, 9, 10, 6];
+const FAQ_ORDER = [1, 2, 12, 3, 11, 7, 8, 5, 4, 9, 10, 6];
 
 function buildFaq() {
   const box = $("#faq"); box.innerHTML = "";

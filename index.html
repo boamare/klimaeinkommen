@@ -92,26 +92,16 @@
     <h2 data-i18n="calc.h2"></h2>
     <p class="lede text" data-i18n="calc.lede"></p>
 
-    <!-- Teil 1: Das bekommen Sie -->
-    <div class="payout">
-      <div class="payout-in">
-        <div class="hh-label" data-i18n="calc.hh"></div>
-        <div class="q"><label data-i18n="q.adults"></label>
-          <div class="opts" data-field="adults" role="group"></div></div>
-        <div class="q" style="margin-bottom:0"><label data-i18n="q.kids"></label>
-          <div class="opts" data-field="kids" role="group"></div></div>
-      </div>
-
-      <div class="payout-out" aria-live="polite">
+    <!-- 1: Das bekommen Sie -->
+    <div class="payout-out" aria-live="polite">
         <div class="po-label" data-i18n="out.label"></div>
         <div class="po-amt"><span class="po-sign" role="img" aria-label="+"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M40 16h20v24h24v20H60v24H40V60H16V40h24z"/></svg></span><span class="po-val" id="poVal">185</span></div>
         <div class="po-unit" data-i18n="out.month"></div>
         <div class="po-year" id="poYear"></div>
       </div>
-    </div>
     <p class="note text" data-i18n="out.note"></p>
 
-    <!-- Preisregler -->
+    <!-- 2: Preis pro Tonne -->
     <div class="price-q">
       <div class="price-head">
         <label for="price" data-i18n="price.label"></label>
@@ -125,13 +115,16 @@
       </div>
     </div>
 
-    <!-- Teil 2: Was teurer wird -->
-    <h3 class="sub-h" data-i18n="teuer.h"></h3>
-    <p class="sub-p text" data-i18n="teuer.lede"></p>
-    <div class="teuer" id="teuer"></div>
-    <p class="note text" data-i18n="teuer.note"></p>
+    <!-- 3: Ihr Haushalt -->
+    <div class="payout-in">
+        <div class="hh-label" data-i18n="calc.hh"></div>
+        <div class="q"><label data-i18n="q.adults"></label>
+          <div class="opts" data-field="adults" role="group"></div></div>
+        <div class="q" style="margin-bottom:0"><label data-i18n="q.kids"></label>
+          <div class="opts" data-field="kids" role="group"></div></div>
+      </div>
 
-    <!-- Teil 3: Wie Sie leben -->
+    <!-- 4: Wie Sie leben -->
     <h3 class="sub-h" data-i18n="life.h"></h3>
     <p class="sub-p text" data-i18n="life.lede"></p>
 
@@ -140,6 +133,7 @@
       <button type="button" data-mode="exact" data-i18n="mode.exact"></button>
     </div>
 
+    <!-- 5: Unter dem Strich, neben den Reglern -->
     <div class="calc">
       <div>
         <div id="sliders"></div>
@@ -163,6 +157,17 @@
     </div>
 
     <p class="note text" id="rFoot"></p>
+
+    <!-- 6: Preisliste, aufklappbar -->
+    <details class="teuer-d">
+      <summary><span data-i18n="teuer.h"></span></summary>
+      <div class="teuer-body">
+        <p class="sub-p text" data-i18n="teuer.lede"></p>
+        <div class="teuer" id="teuer"></div>
+        <p class="note text" data-i18n="teuer.note"></p>
+      </div>
+    </details>
+
     <details class="method text">
       <summary data-i18n="method.sum"></summary>
       <p data-i18n="src.model"></p>
@@ -170,7 +175,6 @@
   </div>
 </section>
 
-<!-- ===== So läuft das ab ===== -->
 <section id="ablauf">
   <div class="wrap">
     <h2 data-i18n="how.h2"></h2>

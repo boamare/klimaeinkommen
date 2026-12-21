@@ -438,9 +438,6 @@ function render() {
   $("#priceVal").textContent = state.price;
   $("#priceYear").textContent = t("price.year").replace("{y}", yearAt(state.price));
 
-  $("#poVal").textContent  = nf(r.inM);
-  $("#poYear").textContent = t("out.year").replace("{v}", nf(r.inY));
-
   renderTeuer();
 
   // Regler

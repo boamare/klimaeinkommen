@@ -579,11 +579,3 @@ section[id]{scroll-margin-top:118px}
 .teuer-d>summary:hover{color:var(--green-d)}
 .teuer-body{padding-bottom:22px}
 
-/* Auszahlung als breite Flaeche: Betrag und Erklaerung nebeneinander */
-@media(min-width:720px){
-  .payout-out{display:grid;grid-template-columns:auto 1fr;gap:4px 30px;align-items:baseline}
-  .po-label{grid-column:1/-1}
-  .po-amt{grid-row:2}
-  .po-unit{grid-row:2;align-self:center}
-  .po-year{grid-column:2;grid-row:3;margin-top:0}
-}

@@ -48,14 +48,11 @@ de: {
 /* Rechner */
 /* --- Teil 1: Das bekommen Sie --- */
 "calc.h2":"Lohnt sich das für mich?",
-"calc.lede":"Zuerst das Einfache: Was bei Ihnen ankommt, hängt nur davon ab, wie viele Sie sind.",
+"calc.lede":"Zuerst das Einfache: der Preis pro Tonne und wie viele Sie sind. Was unter dem Strich bleibt, rechnen Sie gleich danach aus.",
 "calc.hh":"Ihr Haushalt",
 "q.adults":"Erwachsene",
 "q.kids":"Kinder unter 18",
-"out.label":"Ihr Klimaeinkommen",
-"out.month":"Franken im Monat",
-"out.note":"Dieser Betrag ist für alle gleich. Er hängt nicht davon ab, wie Sie wohnen, was Sie fahren oder was Sie verdienen. Erwachsene bekommen den vollen Betrag, Kinder die Hälfte, wer allein lebt das Anderthalbfache.",
-"out.year":"Das sind {v} Franken im Jahr.",
+"out.note":"Was Sie bekommen, ist für alle gleich. Es hängt nicht davon ab, wie Sie wohnen, was Sie fahren oder was Sie verdienen. Erwachsene bekommen den vollen Betrag, Kinder die Hälfte, wer allein lebt das Anderthalbfache.",
 
 "price.label":"Preis pro Tonne",
 "price.year":"So weit wäre der Preis im Jahr {y}.",
@@ -360,14 +357,11 @@ en: {
 
 /* --- Part 1: what you receive --- */
 "calc.h2":"Does this pay off for me?",
-"calc.lede":"The easy part first: what lands in your account depends only on how many of you there are.",
+"calc.lede":"The easy part first: the price per tonne and how many of you there are. What is left at the end comes right after.",
 "calc.hh":"Your household",
 "q.adults":"Adults",
 "q.kids":"Children under 18",
-"out.label":"Your climate income",
-"out.month":"francs a month",
-"out.note":"This amount is the same for everyone. It does not depend on how you live, what you drive or what you earn. Adults get the full amount, children half, people living alone one and a half times as much.",
-"out.year":"That is {v} francs a year.",
+"out.note":"What you receive is the same for everyone. It does not depend on how you live, what you drive or what you earn. Adults get the full amount, children half, people living alone one and a half times as much.",
 
 "price.label":"Price per tonne",
 "price.year":"The price would reach this in {y}.",

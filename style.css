@@ -21,11 +21,15 @@
   --rule2:#E7DECC;
 
   /* Hausfarben */
-  --green:#009F4E;      /* Globus, Titel, grosse Zahlen */
-  --green-l:#75B947;    /* Flaechen mit dunkler Schrift */
-  --green-d:#00733A;    /* kleine gruene Schrift (6:1) */
-  --yellow:#FAEA25;     /* Knoepfe und Hervorhebung, nur dunkle Schrift */
-  --red:#E52528;        /* Fahne */
+  /* Hausfarben nach dem Logo: Abendhimmel (Rot, Orange) ueber dem Planeten (Dunkelgruen) */
+  --green:#2D6A45;      /* Planetengruen: grosse Zahlen, Gewinne (5.6:1 auf Beige) */
+  --green-l:#F39A1E;    /* Orange des Himmels: Flaechen, Balken, Linien; nur dunkle Schrift darauf */
+  --green-d:#1F5A36;    /* kleine gruene Schrift, Links (7:1) */
+  --yellow:#F39A1E;     /* Orange: Diagrammpunkte, Fokus auf Dunkel */
+  --red:#E52528;        /* Himmelrot: Fahne, Logo, Haupt-Knoepfe (weisse Schrift 4.5:1) */
+  --red-d:#C81E21;      /* Hover */
+  --orange:#F39A1E;
+  --gain-on-dark:#9BD3A8; /* Gewinne auf Dunkelgruen (7:1) */
   --on-light:#15321F;
 
   --blue:var(--green-d);
@@ -82,20 +86,20 @@ small{font-size:.8125rem}
   position:sticky;top:0;z-index:40;
   background:rgba(245,239,226,.94);
   backdrop-filter:saturate(140%) blur(8px);
-  border-bottom:4px solid var(--green-l);
+  border-bottom:4px solid var(--orange);
+  border-image:linear-gradient(90deg,var(--red),var(--orange)) 1;
 }
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1875rem;letter-spacing:-0.015em;text-decoration:none;color:var(--green)}
 .brand:hover{color:var(--green)}
-.brand-mark{flex:none}
+.brand-logo{display:block;height:38px;width:auto;flex:none}
 .bar-right{display:flex;align-items:center;gap:14px}
-.join{background:var(--yellow);color:var(--on-light);text-decoration:none;font-size:.875rem;font-weight:600;padding:8px 14px;border-radius:var(--r)}
+.join{background:var(--red);color:#fff;text-decoration:none;font-size:.875rem;font-weight:600;padding:8px 14px;border-radius:var(--r)}
 .join:hover{background:#F2E04A;color:var(--on-light)}
 @media(max-width:480px){
   .bar .wrap{padding:0 16px;gap:8px}
   .brand{gap:7px}
-  .brand em{font-size:1rem}
-  .brand-mark{width:28px;height:28px}
+  .brand-logo{height:30px}
   .bar-right{gap:6px}
   .langs button{padding:5px 6px}
   .join{padding:7px 10px;font-size:.8125rem}
@@ -143,7 +147,7 @@ section:first-of-type{border-top:0}
 .slip-amt{display:flex;align-items:baseline;gap:7px;padding:18px 0 4px;color:var(--plus)}
 .slip-amt .sign,.po-sign{
   display:inline-flex;align-items:center;justify-content:center;align-self:center;flex:none;
-  width:40px;height:40px;border-radius:50%;background:var(--yellow);color:var(--ink);line-height:0}
+  width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;line-height:0}
 .slip-amt .sign svg,.po-sign svg{display:block;width:58%;height:58%;fill:currentColor}
 .slip-amt .val{font-size:3rem;font-weight:700;letter-spacing:-0.035em;line-height:1}
 .slip-amt .cur{font-size:1rem;font-weight:600;color:var(--ink2);align-self:flex-end;padding-bottom:5px}
@@ -392,11 +396,11 @@ input[type=range]::-moz-range-thumb{
 .cta h2{color:var(--on-dark);max-width:18ch}
 .cta p{color:var(--on-dark2);margin-top:16px;max-width:58ch;font-size:.9375rem}
 .btn{
-  display:inline-block;margin-top:24px;padding:13px 22px;background:var(--yellow);color:var(--on-light);
+  display:inline-block;margin-top:24px;padding:13px 22px;background:var(--red);color:#fff;
   font:inherit;font-size:.9375rem;font-weight:600;text-decoration:none;
   border:0;border-radius:var(--r);cursor:pointer;
 }
-.btn:hover{background:#F2E04A;color:var(--on-light)}
+.btn:hover{background:var(--red-d);color:#fff}
 .btn:disabled{opacity:.55;cursor:default}
 
 /* ---------- Anmeldeformular ---------- */
@@ -461,7 +465,7 @@ footer p{margin-bottom:6px;max-width:72ch}
 .kicker{display:flex;align-items:center;gap:10px;margin-bottom:22px;
   font-size:.8125rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ink2)}
 .flag{flex:none;display:block}
-.h1-plus{color:var(--green)}
+.h1-plus{color:var(--red)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .hero-cta .btn{margin-top:0}
 .btn-line{background:transparent;color:var(--green-d);box-shadow:inset 0 0 0 2px var(--green)}
@@ -546,20 +550,20 @@ section[id]{scroll-margin-top:118px}
 .slip,.payout-out,.r-net{background:var(--dark);border-color:transparent}
 .slip{color:var(--on-dark2)}
 .slip-top b,.slip-amt .val{color:var(--on-dark)}
-.slip-amt{color:var(--green-l)}
+.slip-amt{color:var(--gain-on-dark)}
 .slip-amt .cur,.slip-for{color:var(--on-dark2)}
 .slip-foot{border-top-color:rgba(255,255,255,.18);color:var(--on-dark2)}
 
 .payout-out{border-radius:var(--r);padding:26px 28px}
 .po-label{color:var(--on-dark2)}
-.po-amt{color:var(--green-l)}
+.po-amt{color:var(--gain-on-dark)}
 .po-val{color:var(--on-dark)}
 .po-unit{color:var(--on-dark2)}
 .po-year{color:var(--on-dark2)}
 
 .r-net{color:var(--on-dark)}
 .r-net span{color:var(--on-dark)}
-.r-net b{color:var(--green-l)}
+.r-net b{color:var(--gain-on-dark)}
 .r-net.neg{background:#4A2F22}
 .r-net.neg b{color:#F3B49F}
 

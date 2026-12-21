@@ -42,7 +42,7 @@ de: {
 "slip.name":"Klimaeinkommen",
 "slip.month":"November",
 "slip.cur":"CHF",
-"slip.for":"Für zwei Erwachsene und zwei Kinder",
+"slip.for":"Pro Monat, für zwei Erwachsene und zwei Kinder",
 "slip.foot":"Rechenbeispiel bei 100 Franken pro Tonne. Dafür wird teurer, was viel Treibhausgas verursacht: Fliegen, Rindfleisch, Tanken und alles, was von weit her kommt. Nur Heizöl und Gas tragen heute schon einen Teil. Was unter dem Strich bleibt, rechnen Sie gleich hier unten aus.",
 
 /* Rechner */
@@ -352,7 +352,7 @@ en: {
 "slip.name":"Climate Income",
 "slip.month":"November",
 "slip.cur":"CHF",
-"slip.for":"For two adults and two children",
+"slip.for":"Per month, for two adults and two children",
 "slip.foot":"Worked example at 100 francs per tonne. In return, what causes a lot of greenhouse gas gets more expensive: flying, beef, filling up, and anything shipped from far away. Only heating oil and gas already carry part of the price. What is left at the end, you can work out right below.",
 
 /* --- Part 1: what you receive --- */
